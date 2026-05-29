@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Meta tags essenciais para SEO e responsividade -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Barbearia Império - Cortes premium, barba e tratamentos em Ampére, PR. Agende seu horário.">
+  <title>Barbearia Império | Barbearia Premium em Ampére</title>
+
+  <!-- Google Fonts: tipografia elegante para barbearia premium -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Folha de estilos externa -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Link de acessibilidade: permite pular a navegação e ir direto ao conteúdo -->
+  <a href="#main-content" class="skip-link">Ir para o conteúdo principal</a>
+
+  <!-- ==================== NAVBAR FIXA ==================== -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Navegação principal">
+      <!-- Logo da barbearia -->
+      <a href="#inicio" class="nav__logo" aria-label="Barbearia Império - Página inicial">
+        <span class="nav__logo-icon" aria-hidden="true">&#9876;</span>
+        Barbearia Império
+      </a>
+
+      <!-- Botão hambúrguer para menu mobile -->
+      <button
+        class="nav__toggle"
+        id="nav-toggle"
+        aria-label="Abrir menu de navegação"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <!-- Links de navegação -->
+      <ul class="nav__menu" id="nav-menu" role="list">
+        <li><a href="#inicio" class="nav__link">Início</a></li>
+        <li><a href="#sobre" class="nav__link">Sobre</a></li>
+        <li><a href="#servicos" class="nav__link">Serviços</a></li>
+        <li><a href="#galeria" class="nav__link">Galeria</a></li>
+        <li><a href="#contato" class="nav__link">Contato</a></li>
+        <li>
+          <a
+            href="https://wa.me/5546999313442?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio."
+            class="nav__link nav__link--cta"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Agendar
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Conteúdo principal da página -->
+  <main id="main-content">
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <!-- Overlay escuro sobre a imagem de fundo para melhor legibilidade -->
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <div class="hero__content container">
+        <p class="hero__subtitle fade-in">Barbearia Premium</p>
+        <h1 class="hero__title fade-in" id="hero-title">Barbearia Império</h1>
+        <p class="hero__description fade-in">
+          Onde tradição encontra estilo. Cortes impecáveis, barba perfeita e
+          uma experiência exclusiva para o homem moderno.
+        </p>
+        <div class="hero__buttons fade-in">
+          <a
+            href="https://wa.me/5546999313442?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio."
+            class="btn btn--primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Agendar via WhatsApp
+          </a>
+          <a href="#servicos" class="btn btn--secondary">Ver Serviços</a>
+        </div>
+      </div>
+
+      <!-- Indicador visual de scroll -->
+      <a href="#sobre" class="hero__scroll" aria-label="Rolar para a seção Sobre">
+        <span class="hero__scroll-icon" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ==================== SEÇÃO SOBRE ==================== -->
+    <section class="about section" id="sobre" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section__header fade-in">
+          <span class="section__tag">Quem Somos</span>
+          <h2 class="section__title" id="about-title">Sobre a Barbearia Império</h2>
+        </div>
+
+        <!-- Grid: imagem + texto lado a lado no desktop -->
+        <div class="about__grid">
+          <div class="about__image fade-in">
+            <img
+              src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=600&h=700&fit=crop"
+              alt="Interior elegante da Barbearia Império com cadeiras de couro e ambiente sofisticado"
+              loading="lazy"
+              width="600"
+              height="700"
+            >
+          </div>
+
+          <div class="about__content fade-in">
+            <p>
+              A <strong>Barbearia Império</strong> nasceu da paixão por transformar
+              cada visita em uma experiência única. Com mais de uma década de
+              tradição em Ampére, combinamos técnicas clássicas de barbearia com
+              tendências contemporâneas.
+            </p>
+            <p>
+              Nossa equipe de barbeiros especializados utiliza produtos premium
+              e ferramentas de alta qualidade para garantir resultados impecáveis
+              em cada corte, barba e tratamento.
+            </p>
+
+            <!-- Estatísticas usando Flexbox -->
+            <ul class="about__stats" role="list">
+              <li class="about__stat">
+                <span class="about__stat-number">10+</span>
+                <span class="about__stat-label">Anos de Experiência</span>
+              </li>
+              <li class="about__stat">
+                <span class="about__stat-number">5.000+</span>
+                <span class="about__stat-label">Clientes Atendidos</span>
+              </li>
+              <li class="about__stat">
+                <span class="about__stat-number">100%</span>
+                <span class="about__stat-label">Satisfação</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SEÇÃO SERVIÇOS ==================== -->
+    <section class="services section section--dark" id="servicos" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section__header fade-in">
+          <span class="section__tag">O Que Oferecemos</span>
+          <h2 class="section__title" id="services-title">Nossos Serviços</h2>
+          <p class="section__description">
+            Serviços premium pensados para o homem que valoriza qualidade e estilo.
+          </p>
+        </div>
+
+        <!-- Grid de cards de serviços -->
+        <div class="services__grid">
+          <article class="service-card fade-in">
+            <div class="service-card__icon" aria-hidden="true">&#9986;</div>
+            <h3 class="service-card__title">Corte Clássico</h3>
+            <p class="service-card__description">
+              Corte personalizado com técnicas tradicionais e acabamento impecável.
+            </p>
+            <span class="service-card__price">R$ 45,00</span>
+          </article>
+
+          <article class="service-card fade-in">
+            <div class="service-card__icon" aria-hidden="true">&#128136;</div>
+            <h3 class="service-card__title">Barba Completa</h3>
+            <p class="service-card__description">
+              Modelagem, toalha quente e finalização com produtos premium.
+            </p>
+            <span class="service-card__price">R$ 35,00</span>
+          </article>
+
+          <article class="service-card fade-in">
+            <div class="service-card__icon" aria-hidden="true">&#9733;</div>
+            <h3 class="service-card__title">Combo Império</h3>
+            <p class="service-card__description">
+              Corte + barba + tratamento capilar. A experiência completa.
+            </p>
+            <span class="service-card__price">R$ 70,00</span>
+          </article>
+
+          <article class="service-card fade-in">
+            <div class="service-card__icon" aria-hidden="true">&#127807;</div>
+            <h3 class="service-card__title">Tratamento Capilar</h3>
+            <p class="service-card__description">
+              Hidratação profunda e revitalização para cabelos e couro cabeludo.
+            </p>
+            <span class="service-card__price">R$ 30,00</span>
+          </article>
+
+          <article class="service-card fade-in">
+            <div class="service-card__icon" aria-hidden="true">&#128170;</div>
+            <h3 class="service-card__title">Design de Sobrancelha</h3>
+            <p class="service-card__description">
+              Modelagem precisa para realçar sua expressão e harmonizar o rosto.
+            </p>
+            <span class="service-card__price">R$ 20,00</span>
+          </article>
+
+          <article class="service-card fade-in">
+            <div class="service-card__icon" aria-hidden="true">&#127866;</div>
+            <h3 class="service-card__title">Pacote VIP</h3>
+            <p class="service-card__description">
+              Serviço exclusivo com bebida cortesia e atendimento prioritário.
+            </p>
+            <span class="service-card__price">R$ 120,00</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== GALERIA DE CORTES ==================== -->
+    <section class="gallery section" id="galeria" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section__header fade-in">
+          <span class="section__tag">Portfólio</span>
+          <h2 class="section__title" id="gallery-title">Galeria de Cortes</h2>
+          <p class="section__description">
+            Confira alguns dos nossos trabalhos e inspire-se para o seu próximo visual.
+          </p>
+        </div>
+
+        <!-- Grid responsivo de imagens -->
+        <div class="gallery__grid">
+          <figure class="gallery__item fade-in">
+            <img
+              src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=400&h=500&fit=crop"
+              alt="Corte degradê moderno masculino"
+              loading="lazy"
+              width="400"
+              height="500"
+            >
+            <figcaption class="gallery__caption">Degradê Moderno</figcaption>
+          </figure>
+
+          <figure class="gallery__item fade-in">
+            <img
+              src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=400&h=500&fit=crop"
+              alt="Barba bem aparada com acabamento profissional"
+              loading="lazy"
+              width="400"
+              height="500"
+            >
+            <figcaption class="gallery__caption">Barba Impecável</figcaption>
+          </figure>
+
+          <figure class="gallery__item fade-in">
+            <img
+              src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=400&h=500&fit=crop"
+              alt="Corte clássico com pompadour"
+              loading="lazy"
+              width="400"
+              height="500"
+            >
+            <figcaption class="gallery__caption">Pompadour Clássico</figcaption>
+          </figure>
+
+          <figure class="gallery__item fade-in">
+            <img
+              src="https://images.unsplash.com/photo-1622286342621-4bd786b24435?w=400&h=500&fit=crop"
+              alt="Fade alto com desenho na lateral"
+              loading="lazy"
+              width="400"
+              height="500"
+            >
+            <figcaption class="gallery__caption">Fade Alto</figcaption>
+          </figure>
+
+          <figure class="gallery__item fade-in">
+            <img
+              src="https://images.unsplash.com/photo-1593702277817-f2b462944559?w=400&h=500&fit=crop"
+              alt="Corte social elegante para ambiente corporativo"
+              loading="lazy"
+              width="400"
+              height="500"
+            >
+            <figcaption class="gallery__caption">Social Elegante</figcaption>
+          </figure>
+
+          <figure class="gallery__item fade-in">
+            <img
+              src="https://images.unsplash.com/photo-1605497788043-6a54f8e5de50?w=400&h=500&fit=crop"
+              alt="Barbeiro aplicando toalha quente no cliente"
+              loading="lazy"
+              width="400"
+              height="500"
+            >
+            <figcaption class="gallery__caption">Experiência Premium</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SEÇÃO CONTATO ==================== -->
+    <section class="contact section section--dark" id="contato" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section__header fade-in">
+          <span class="section__tag">Fale Conosco</span>
+          <h2 class="section__title" id="contact-title">Entre em Contato</h2>
+          <p class="section__description">
+            Agende seu horário ou tire suas dúvidas. Estamos prontos para atendê-lo.
+          </p>
+        </div>
+
+        <div class="contact__grid">
+          <!-- Informações de contato -->
+          <div class="contact__info fade-in">
+            <div class="contact__item">
+              <span class="contact__icon" aria-hidden="true">&#128205;</span>
+              <div>
+                <h3 class="contact__item-title">Endereço</h3>
+                <address class="contact__item-text">
+                  Av. Rio Branco, 365<br>
+                  Ampére - PR, CEP 85640-000
+                </address>
+              </div>
+            </div>
+
+            <div class="contact__item">
+              <span class="contact__icon" aria-hidden="true">&#128222;</span>
+              <div>
+                <h3 class="contact__item-title">WhatsApp</h3>
+                <a
+                  href="https://wa.me/5546999313442?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio."
+                  class="contact__item-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  (46) 99931-3442
+                </a>
+              </div>
+            </div>
+
+            <div class="contact__item">
+              <span class="contact__icon" aria-hidden="true">&#9993;</span>
+              <div>
+                <h3 class="contact__item-title">E-mail</h3>
+                <a href="mailto:brocadaobh@gmail.com" class="contact__item-link">
+                  brocadaobh@gmail.com
+                </a>
+              </div>
+            </div>
+
+            <div class="contact__item">
+              <span class="contact__icon" aria-hidden="true">&#128339;</span>
+              <div>
+                <h3 class="contact__item-title">Horário de Funcionamento</h3>
+                <p class="contact__item-text">
+                  Seg a Sex: 9h às 19h<br>
+                  Sábado: 8h às 17h
+                </p>
+              </div>
+            </div>
+
+            <!-- Botão flutuante de WhatsApp -->
+            <a
+              href="https://wa.me/5546999313442?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio."
+              class="btn btn--whatsapp"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span aria-hidden="true">&#128172;</span>
+              Chamar no WhatsApp
+            </a>
+          </div>
+
+          <!-- Formulário de contato -->
+          <form class="contact__form fade-in" id="contact-form" novalidate>
+            <div class="form__group">
+              <label for="nome" class="form__label">Nome completo</label>
+              <input
+                type="text"
+                id="nome"
+                name="nome"
+                class="form__input"
+                placeholder="Seu nome"
+                required
+                autocomplete="name"
+                aria-describedby="nome-erro"
+              >
+              <span class="form__error" id="nome-erro" role="alert"></span>
+            </div>
+
+            <div class="form__group">
+              <label for="email" class="form__label">E-mail</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form__input"
+                placeholder="seu@email.com"
+                required
+                autocomplete="email"
+                aria-describedby="email-erro"
+              >
+              <span class="form__error" id="email-erro" role="alert"></span>
+            </div>
+
+            <div class="form__group">
+              <label for="telefone" class="form__label">Telefone</label>
+              <input
+                type="tel"
+                id="telefone"
+                name="telefone"
+                class="form__input"
+                placeholder="(46) 99999-9999"
+                required
+                autocomplete="tel"
+                aria-describedby="telefone-erro"
+              >
+              <span class="form__error" id="telefone-erro" role="alert"></span>
+            </div>
+
+            <div class="form__group">
+              <label for="servico" class="form__label">Serviço desejado</label>
+              <select id="servico" name="servico" class="form__input form__select" required aria-describedby="servico-erro">
+                <option value="">Selecione um serviço</option>
+                <option value="Corte Clássico">Corte Clássico</option>
+                <option value="Barba Completa">Barba Completa</option>
+                <option value="Combo Império">Combo Império</option>
+                <option value="Tratamento Capilar">Tratamento Capilar</option>
+                <option value="Design de Sobrancelha">Design de Sobrancelha</option>
+                <option value="Pacote VIP">Pacote VIP</option>
+              </select>
+              <span class="form__error" id="servico-erro" role="alert"></span>
+            </div>
+
+            <div class="form__group">
+              <label for="mensagem" class="form__label">Mensagem</label>
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                class="form__input form__textarea"
+                placeholder="Conte-nos como podemos ajudar..."
+                rows="4"
+                aria-describedby="mensagem-erro"
+              ></textarea>
+              <span class="form__error" id="mensagem-erro" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">
+              Enviar Mensagem
+            </button>
+
+            <!-- Mensagem de feedback após envio -->
+            <p class="form__success" id="form-success" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <!-- Google Maps incorporado -->
+        <div class="contact__map fade-in">
+          <h3 class="contact__map-title">Nossa Localização</h3>
+          <iframe
+            class="contact__map-iframe"
+            src="https://maps.google.com/maps?q=Av.+Rio+Branco+365,+Amp%C3%A9re,+PR,+85640-000&output=embed"
+            title="Mapa com a localização da Barbearia Império na Av. Rio Branco, 365, Ampére - PR"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== RODAPÉ ==================== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#inicio" class="footer__logo">Barbearia Império</a>
+        <p class="footer__text">
+          Tradição, estilo e excelência em cada corte.
+        </p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Links do rodapé">
+        <h3 class="footer__title">Links Rápidos</h3>
+        <ul role="list">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__contact">
+        <h3 class="footer__title">Contato</h3>
+        <p>Av. Rio Branco, 365 — Ampére, PR</p>
+        <a href="mailto:brocadaobh@gmail.com">brocadaobh@gmail.com</a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; 2026 Barbearia Império. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante: voltar ao topo -->
+  <button
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Voltar ao topo da página"
+    title="Voltar ao topo"
+  >
+    <span aria-hidden="true">&#8593;</span>
+  </button>
+
+  <!-- Botão flutuante de WhatsApp (visível em todas as páginas) -->
+  <a
+    href="https://wa.me/5546999313442?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Agendar horário via WhatsApp"
+  >
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.884 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <!-- Script JavaScript externo -->
+  <script src="script.js"></script>
+</body>
+</html>
